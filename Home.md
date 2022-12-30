@@ -5,8 +5,8 @@ Prédicat est un incroyable langage de query qui peut servir à la fois de base 
 
 [Introduction](Introduction) DONE  
 [langage](langage) TODO  
-[Architecture](Architect  ure)
+[Architecture](Architecture)
 [remarques](remarques)  
-[user_interface](user_i  nterface)
+[user_interface](user_interface)  
 [parseur](parseur)  
 
