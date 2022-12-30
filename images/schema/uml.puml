@@ -1,0 +1,41 @@
+@startuml
+scale 10
+
+enum Pred_Stat {
+	Single(String)
+	Couple(String, String)
+	Triplet(String, String, String)
+}
+
+enum Data {
+	Graphs
+	Data_frame
+	Csv
+	Json
+}
+
+object traductor {
+		
+}
+
+interface Importer {
+	---
+	* to_graph(String) -> Graph
+}
+
+interface Exporter {
+	---
+	* from_graph()
+	* from_data_frame()
+}
+
+enum knowledge {
+	[Fact]
+	[Rule]
+}
+
+' Le rôle des machines d'inférence est de lire les commandes et de générer d'autre commandes
+interface Inference_engines {
+	* infer([Command]) -> [Command]
+}
+@enduml

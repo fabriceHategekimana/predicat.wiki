@@ -1,0 +1,39 @@
+@startuml
+scale 10
+
+package CLI {
+	component importers
+	component shell
+}
+
+database Data {
+	component knowledge
+}
+
+package Intelligence {
+	component parser
+	component inferences
+	component controllers
+}
+
+package Display {
+	port displayport
+	component exporter
+	component displayer
+	component graph
+	parser --> displayport
+	displayport -> exporter
+	displayport -> displayer
+	displayport -> graph
+}
+
+importers --> controllers : modifier
+shell --> controllers
+inferences -> controllers
+controllers -> inferences
+importers --> parser : query
+shell --> parser
+inferences -> knowledge : fill
+parser --> knowledge : query
+
+@enduml

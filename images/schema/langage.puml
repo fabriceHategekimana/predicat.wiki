@@ -1,0 +1,15 @@
+@startuml
+scale 10
+
+object langage {
+	4: module
+	---
+	3: compositor
+	---
+	2: soft_predicat
+	---
+	1: raw_predicat
+	---
+	0: (sql)
+}
+@enduml

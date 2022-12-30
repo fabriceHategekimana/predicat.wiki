@@ -1,0 +1,55 @@
+@startuml
+scale 10
+
+object raw_predicat_query #20b6e2 {
+	get $A $B ... | $A l c ... $B = "h" ...
+}
+
+object raw_predicat_header #20b6e2 {
+	get $A $B ...
+}
+
+object raw_predicat_columns #20b6e2 {
+	$A l c ...
+}
+
+object raw_predicat_comparison #20b6e2 {
+	$B = "h" ...
+}
+
+raw_predicat_query --> raw_predicat_header
+raw_predicat_query --> raw_predicat_columns
+raw_predicat_query --> raw_predicat_comparison
+
+' partie pour le SQL
+object SQL_header {
+	select A, B, ...
+}
+
+object SQL_columns {
+	select subject as A, ...
+	select ...
+}
+
+object SQL_comparison {
+	where B = "h", C < 89;
+}
+
+object SQL_query {
+	select A, B, ... (
+		select subject as A, ...
+		select ...
+	) where B = "h", C < 89;
+}
+
+SQL_header --> SQL_query
+SQL_columns --> SQL_query
+SQL_comparison --> SQL_query
+
+' connecter les deux langages
+
+raw_predicat_header --> SQL_header
+raw_predicat_columns --> SQL_columns
+raw_predicat_comparison --> SQL_comparison
+
+@enduml
