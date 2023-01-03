@@ -14,4 +14,3 @@ Le parseur `word` est plus général que le parseur `connector` donc connector p
 ### espaces
 Les termes prendront souvent un espace avant et utiliseront pour la majorité le sequenceur `preceded` qui ignorera l'espace.
 
-TODO: Éviter les pertes d'informations quand on remonte les éléments du langage

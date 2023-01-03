@@ -14,7 +14,7 @@ L'architecture se divise actuellement en 4 parties:
 # CLI
 Le CLI possède deux composants:
 
-- le shell
+- le [shell](shell) TODO
 - l'[importer](importer) DONE
 
 ## Le shell
