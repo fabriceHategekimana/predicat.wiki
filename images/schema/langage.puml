@@ -6,9 +6,9 @@ object langage {
 	---
 	3: compositor
 	---
-	2: soft_predicat
+	2: soft_predicat 
 	---
-	1: raw_predicat
+	1: raw_predicat TODO
 	---
 	0: (sql)
 }
