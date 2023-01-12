@@ -29,12 +29,12 @@ L'entête de sélection qui correspont à un entête supérieur de SQL: Select
 - [X] comparison:
 	- [X] Comparison operators CoOp 
 	- [X] add a test to check error with comparison operators
-- [.] Groupe everyone:
+- [X] Groupe everyone:
 	- [X] first simple query
-	- [ ] multiple variables TODO
-	- [ ] "and" operators
-	- [ ] multiple triplets
-	- [ ] multiple comparisons
+	- [X] multiple variables
+	- [X] "and" operators
+	- [X] multiple triplets
+	- [X] multiple comparisons
 - [ ] Convert to sql:
 	- [ ] header
 	- [ ] columns
