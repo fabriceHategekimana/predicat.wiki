@@ -35,7 +35,10 @@ L'entête de sélection qui correspont à un entête supérieur de SQL: Select
 	- [X] "and" operators
 	- [X] multiple triplets
 	- [X] multiple comparisons
-- [ ] Convert to sql:
-	- [ ] header
-	- [ ] columns
-	- [ ] comparison
+- [O] Convert to sql:
+	- [X] header
+	- [X] columns
+	- [X] comparison
+	- [ ] improve
+
+[//]: # TODO: Comment traiter les unions ?
