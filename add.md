@@ -1,0 +1,42 @@
+La commande add permet de pouvoir ajouter des éléments:
+[dataframe] -> serialized query
+
+Exemples:
+Sans utiliser le dataframe
+```
+add Louis ami Ani
+
+result:
+INSERT INTO facts (subject, link, goal)
+VALUES (Louis, ami, Ani); 
+```
+
+Avec un dataframe qui a les colonne (nom, age)
+```
+add $nom est mineur
+
+result:
+INSERT INTO facts (subject, link, goal)
+VALUES
+(nom1, est, mineur),
+(nom2, est, mineur)
+...
+(nomN, est, mineur);
+```
+
+Avec des and
+```
+add Louis ami Ani and Sophia ami Marc
+
+result:
+INSERT INTO facts (subject, link, goal)
+VALUES
+(Louis, ami, Ani),
+(Sophia, ami, Marc); 
+```
+
+- [ ] modifier add:
+	- [ ] parse add
+	- [ ] pour chaque triplet : créer les tuples avec le df
+	- [ ] combiner les tuples
+	- [ ] faire la commande

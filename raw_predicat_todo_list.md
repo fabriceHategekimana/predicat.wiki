@@ -1,0 +1,23 @@
+# But
+- [X] header:
+	- [X] selectors/get
+	- [X] variables
+- [o] columns:
+	- [X] separator
+	- [X] triplets:
+		- [X] words
+		- [X] variables
+- [X] comparison:
+	- [X] Comparison operators CoOp 
+	- [X] add a test to check error with comparison operators
+- [X] Groupe everyone:
+	- [X] first simple query
+	- [X] multiple variables
+	- [X] "and" operators
+	- [X] multiple triplets
+	- [X] multiple comparisons
+- [X] Convert to sql:
+	- [X] header
+	- [X] columns
+	- [X] comparison
+	- [X] improve
