@@ -3,6 +3,9 @@
 Prédicat adopte une structure bien singulière qui peut ses résumer avec cette simple image:
 
 ![architecture](images/schema/component.png)
+
+![hierarchie](./images/diagrams/hierarchie.png)
+
 L'architecture se divise actuellement en 4 parties:
 
 - CLI
@@ -33,5 +36,3 @@ Actions:
 - [ ] connection à data.db
 - [ ] créer si n'existe pas les tables
 - [ ] fonctions pour le select
-
-
