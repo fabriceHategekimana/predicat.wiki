@@ -1,0 +1,23 @@
+@startuml
+scale 10
+
+title Couplage des modules
+
+component Main {
+	
+}
+
+component Parser {
+	
+}
+
+component Knowledge {
+	
+}
+
+Main -right-> Parser : Commandes
+Parser -left-> Main : Queries
+Main -up-> Knowledge : Queries
+Knowledge -down-> Main : DataFrame
+
+@enduml
