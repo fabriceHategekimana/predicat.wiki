@@ -27,4 +27,3 @@ L'entête de sélection qui correspont à un entête supérieur de SQL: Select
 J'ai fait une ébauche sur comment traiter les union ici:
 
 [traitement_union](traitement_union) TODO
-
