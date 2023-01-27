@@ -2,14 +2,14 @@
 scale 10
 
 object langage {
-	4: module
+	5: module 
 	---
-	3: compositor
+	4: predicat
 	---
-	2: soft_predicat 
+	3: query-modifier 
 	---
-	1: raw_predicat TODO
+	2: soft_predicat
 	---
-	0: (sql)
+	1: row_predicat
 }
 @enduml
