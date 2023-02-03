@@ -1,7 +1,13 @@
 La commande add permet de pouvoir ajouter des éléments:
 [dataframe] -> serialized query
 
-Exemples:
+result:
+INSERT INTO facts (subject, link, goal)
+VALUES (Louis, ami, Ani); 
+
+## Exemple 1:
+
+![add_modifier1](./add_modifire1.png) DONE
 Sans utiliser le dataframe
 ```
 add Louis ami Ani
@@ -11,6 +17,7 @@ INSERT INTO facts (subject, link, goal)
 VALUES (Louis, ami, Ani); 
 ```
 
+## Exemple 2
 Avec un dataframe qui a les colonne (nom, age)
 ```
 add $nom est mineur
@@ -24,6 +31,7 @@ VALUES
 (nomN, est, mineur);
 ```
 
+## Exemple 3
 Avec des and
 ```
 add Louis ami Ani and Sophia ami Marc

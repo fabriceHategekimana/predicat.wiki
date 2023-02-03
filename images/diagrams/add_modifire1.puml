@@ -1,0 +1,20 @@
+@startuml
+scale 10
+
+component modifier
+note right of modifier: "add Louis ami Ani"
+
+component langage
+note right of langage: "Add([Tri(Twww('Louis','ami','Ani'))])"
+
+component sql 
+note right of sql
+	"INSERT INTO facts (subject, link, goal) 
+	VALUES (Louis, ami, Ani);"
+end note
+
+modifier --> langage
+langage --> sql
+
+
+@enduml
