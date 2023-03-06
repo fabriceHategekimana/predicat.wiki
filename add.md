@@ -12,6 +12,8 @@ Sans utiliser le dataframe
 ```
 add Louis ami Ani
 
+[(Louis, ami, Ani)]
+
 result:
 INSERT INTO facts (subject, link, goal)
 VALUES (Louis, ami, Ani); 
@@ -21,6 +23,8 @@ VALUES (Louis, ami, Ani);
 Avec un dataframe qui a les colonne (nom, age)
 ```
 add $nom est mineur
+
+[($nom, est, mineur)]
 
 result:
 INSERT INTO facts (subject, link, goal)
@@ -35,6 +39,8 @@ VALUES
 Avec des and
 ```
 add Louis ami Ani and Sophia ami Marc
+
+[(Louis,ami,ani), (Sophia,ami,Marc)]
 
 result:
 INSERT INTO facts (subject, link, goal)

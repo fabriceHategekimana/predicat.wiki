@@ -12,11 +12,12 @@ J'ai fait quelques exemples intéressants
 
 # CONCLUSION
 
-Un requête raw prédicat classique se divise en 3 pratie.
+Un requête raw prédicat classique se divise en 3 pratis:
+- header
+- columns
+- comparison
 
-L'entête de sélection qui correspont à un entête supérieur de SQL: Select 
-
-![raw to sql](images/diagrams/from_raw_predicat_to_sql.png)
+![raw to sql](images/diagrams/from_raw_predicat_to_sql.png) DONE
 
 [raw_predicat_todo_list](raw_predicat_todo_list) DONE
 
