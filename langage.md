@@ -3,7 +3,7 @@
 Nous avons 5 couches de langage:
 - la couche de module ([module_language](module_language))
 - la couche [predicat](predicat)
-- la couche query-modifier ([query](query), [modifier](modifier)) TODO
+- la couche [pipe_command](pipe_command) ([query](query), [modifier](modifier)) TODO
 - la couche du predicat doux ([soft_predicat](soft_predicat))
 - la couche du predicat cru ([raw_predicat](raw_predicat)) 
 

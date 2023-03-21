@@ -6,7 +6,7 @@ object langage {
 	---
 	4: predicat
 	---
-	3: query-modifier 
+	3: pipe_command
 	---
 	2: soft_predicat
 	---
