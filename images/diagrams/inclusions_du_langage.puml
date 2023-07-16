@@ -1,44 +1,41 @@
 @startuml
 scale 10
 
-package module #CCCCFF {
-	package predicat #snow {
-		package query #FFAAAA {
-			package soft_predicat #8888FF {
-				package raw_predicat #FF6666 {
-					component get	
-				}
-			}	
-		}
-		package modifier #FFAAAA {
-			component add
-			component delete	
-		}
-		
-	}	
-	package importer #snow {
-		component csv	
-		component json	
-	}
-	importer -down-> exporter
-	package exporter #snow {
-		component csv_	
-		component json_
-	}
-	package controller #snow {
-		component rules	
-		component IA	
-	}
-	exporter -left-> controller
-	package inference #snow {
-		component rules_
-		component IA_
-	}
-	controller -right-> inference
+component parser
 
-	package knowledge #snow {
-		component sql
-	}
+component importer  {
+	component csv	
+	component json	
+}
+component exporter  {
+	component csv_	
+	component json_
+}
+component controller  {
+	component rules	
+	component IA	
+}
+component inference  {
+	component rules_
+	component IA_
+}
+component knowledge <<Manage commands/datas>>  {
+	component sql
 }
 
+component commands {
+
+}
+
+component interface {
+
+}
+
+interface -right-> parser
+interface -left-> commands
+commands -left-> importer
+commands -down-> exporter
+parser -down-> inference
+inference -down-> controller
+controller -down-> knowledge
 @enduml
